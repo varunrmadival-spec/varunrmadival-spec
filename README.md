@@ -1,39 +1,29 @@
-👋 Hi, I'm Varun!
 
-Aspiring Data Analyst | Python | SQL | Excel | Power BI
+## Hi there 👋, I'm Varun Madival
 
-🚀 About Me
+**Aspiring Data Analyst | BCA Graduate**
 
-I'm a BCA graduate (2026), passionate about Data Analytics.
+I'm passionate about Data Analytics and enjoy working with data to discover meaningful insights.
 
-Currently learning Data Analytics and developing my technical skills.
+### About Me
+- 🎓 BCA Graduate
+- 📊 Completed Data Analytics Course at DataMites
+- 🐍 Learning Python and SQL
+- 📈 Interested in Excel and Power BI
+- 🎯 Aspiring to become a Data Analyst
 
-I enjoy exploring data, finding trends, creating dashboards, and solving business problems.
-
-🛠️ Technical Skills
-
-- Microsoft Excel
-- SQL
+### Skills
 - Python
+- SQL
+- Microsoft Excel
 - Power BI
 - Data Analysis
 
-📚 Currently Learning
+### Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/varun-madival-6961ba38b)
+- [Instagram](https://www.instagram.com/itz_varun___31/)
 
-- Data Cleaning
-- Data Visualization
-- Exploratory Data Analysis
-- Dashboard Development
+---
 
-🎯 Career Goal
+⭐ Thanks for visiting my profile!
 
-To become a skilled Data Analyst and start my career in Bangalore.
-
-📂 My Projects
-
-Coming soon! I will upload my Data Analytics projects here.
-
-📫 Contact
-
-- LinkedIn: Add your LinkedIn URL
-- Email: Add your email address
