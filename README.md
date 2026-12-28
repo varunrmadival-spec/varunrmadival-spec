@@ -22,7 +22,7 @@ I'm passionate about Data Analytics and enjoy working with data to discover mean
 ### Connect With Me
 - [LinkedIn](https://www.linkedin.com/in/varun-madival-6961ba38b)
 - [Instagram](https://www.instagram.com/itz_varun___31/)
-varunrmadival@gmail.com
+- 📧 Email: [varunrmadival@gmail.com](mailto:varunrmadival@gmail.com)
 
 ---
 
