@@ -1,16 +1,39 @@
-## Hi there 👋
+👋 Hi, I'm Varun!
 
-<!--
-**varunrmadival-spec/varunrmadival-spec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst | Python | SQL | Excel | Power BI
 
-Here are some ideas to get you started:
+🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a BCA graduate (2026), passionate about Data Analytics.
+
+Currently learning Data Analytics and developing my technical skills.
+
+I enjoy exploring data, finding trends, creating dashboards, and solving business problems.
+
+🛠️ Technical Skills
+
+- Microsoft Excel
+- SQL
+- Python
+- Power BI
+- Data Analysis
+
+📚 Currently Learning
+
+- Data Cleaning
+- Data Visualization
+- Exploratory Data Analysis
+- Dashboard Development
+
+🎯 Career Goal
+
+To become a skilled Data Analyst and start my career in Bangalore.
+
+📂 My Projects
+
+Coming soon! I will upload my Data Analytics projects here.
+
+📫 Contact
+
+- LinkedIn: Add your LinkedIn URL
+- Email: Add your email address
