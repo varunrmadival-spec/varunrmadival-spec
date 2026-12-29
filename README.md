@@ -86,7 +86,7 @@ Big Data Practice| PySpark
   <a href="https://github.com/varunrmadival-spec">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href=" in/varun-madival-6961ba38b">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>📧 Email: varunrmadival@gmail.com
