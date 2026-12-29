@@ -89,7 +89,7 @@ Big Data Practice| PySpark
   <a href="YOUR_LINKEDIN_URL">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-</p>📧 Email: YOUR_EMAIL_ADDRESS
+</p>📧 Email: varunrmadival@gmail.com
 
 ---
 
