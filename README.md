@@ -13,7 +13,7 @@ I enjoy exploring datasets, identifying trends, solving business problems and bu
 - 🎓 BCA Graduate (2026)
 - 📊 Learning Data Analytics at DataMites
 - 🐍 Learning Python and SQL
-- 📈 Interested in Excel and Power BI
+- 📈 Practising Microsoft Excel and Power BI
 - ⚡ Currently exploring Big Data and PySpark
 - 🎯 Aspiring to become a professional Data Analyst
 - 🌱 Continuously learning and improving my analytical skills
@@ -23,10 +23,10 @@ I enjoy exploring datasets, identifying trends, solving business problems and bu
 
 🛠️ Tech Stack & Tools
 
-💻 Programming & Data Analysis
+💻 Programming & Development Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" />
 </p>📊 Data Analytics & Visualization
 
 <p align="left">
@@ -55,7 +55,7 @@ I enjoy exploring datasets, identifying trends, solving business problems and bu
 - Data Visualization
 - Dashboard Development
 - Business Reporting
-- Big Data Processing (Learning)
+- Big Data Processing
 
 ---
 
@@ -86,8 +86,11 @@ Big Data Practice| PySpark
   <a href="https://github.com/varunrmadival-spec">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href=" in/varun-madival-6961ba38b">
+  <a href="https://www.linkedin.com/in/varun-madival-6961ba38b">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:varunrmadival@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>📧 Email: varunrmadival@gmail.com
 
